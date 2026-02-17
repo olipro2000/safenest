@@ -1,0 +1,183 @@
+Folder PATH listing
+Volume serial number is 44C5-2A68
+C:.
+|   .htaccess
+|   database.sql
+|   DEPLOYMENT.md
+|   DOCUMENTATION_INDEX.md
+|   FILE_TREE.txt
+|   GETTING_STARTED.md
+|   install-check.bat
+|   install-check.sh
+|   PHASE1_VALIDATION.md
+|   PROJECT_COMPLETE.md
+|   QUICK_REFERENCE.md
+|   README.md
+|   routes.php
+|   SECURITY.md
+|   SYSTEM_OVERVIEW.md
+|   TESTING.md
+|   
++---.qodo
+|   +---agents
+|   \---workflows
++---app
+|   +---controllers
+|   |   |   AdminController.php
+|   |   |   AuthController.php
+|   |   |   BlogController.php
+|   |   |   ContactController.php
+|   |   |   DonateController.php
+|   |   |   HomeController.php
+|   |   |   PageController.php
+|   |   |   ProgramController.php
+|   |   |   
+|   |   \---admin
+|   |           AuditLogController.php
+|   |           BlogManagementController.php
+|   |           CaseManagementController.php
+|   |           DashboardController.php
+|   |           DonationManagementController.php
+|   |           ExportController.php
+|   |           ImpactMetricsController.php
+|   |           ProgramManagementController.php
+|   |           UserManagementController.php
+|   |           
+|   +---models
+|   |       AuditLog.php
+|   |       BlogCategory.php
+|   |       BlogPost.php
+|   |       CaseModel.php
+|   |       CaseNote.php
+|   |       ContactSubmission.php
+|   |       Donation.php
+|   |       ImpactMetric.php
+|   |       Page.php
+|   |       Program.php
+|   |       User.php
+|   |       
+|   \---views
+|       +---admin
+|       |   |   audit-logs.php
+|       |   |   blog.php
+|       |   |   cases.php
+|       |   |   dashboard.php
+|       |   |   donations.php
+|       |   |   impact.php
+|       |   |   programs.php
+|       |   |   users.php
+|       |   |   
+|       |   +---audit-logs
+|       |   |       index.php
+|       |   |       
+|       |   +---blog
+|       |   |       create.php
+|       |   |       edit.php
+|       |   |       index.php
+|       |   |       
+|       |   +---cases
+|       |   |       create.php
+|       |   |       index.php
+|       |   |       view.php
+|       |   |       
+|       |   +---dashboard
+|       |   |       index.php
+|       |   |       
+|       |   +---donations
+|       |   |       create.php
+|       |   |       index.php
+|       |   |       index_toolbar.php
+|       |   |       
+|       |   +---metrics
+|       |   |       index.php
+|       |   |       
+|       |   +---programs
+|       |   |       create.php
+|       |   |       edit.php
+|       |   |       index.php
+|       |   |       
+|       |   \---users
+|       |           create.php
+|       |           edit.php
+|       |           index.php
+|       |           
+|       +---auth
+|       |       login.php
+|       |       
+|       +---blog
+|       |       index.php
+|       |       show.php
+|       |       
+|       +---contact
+|       |       index.php
+|       |       
+|       +---donate
+|       |       index.php
+|       |       success.php
+|       |       
+|       +---errors
+|       |       404.php
+|       |       
+|       +---home
+|       |       about.php
+|       |       blog-post.php
+|       |       blog.php
+|       |       contact.php
+|       |       donate.php
+|       |       impact.php
+|       |       index.php
+|       |       programs.php
+|       |       
+|       +---layouts
+|       |       admin.php
+|       |       auth.php
+|       |       main.php
+|       |       public.php
+|       |       
+|       +---pages
+|       |       impact.php
+|       |       show.php
+|       |       
+|       \---programs
+|               index.php
+|               show.php
+|               
++---config
+|       config.php
+|       database.php
+|       
++---core
+|       Auth.php
+|       Controller.php
+|       CSRF.php
+|       CSVExporter.php
+|       Database.php
+|       Helpers.php
+|       Mail.php
+|       Middleware.php
+|       Model.php
+|       PDFGenerator.php
+|       Router.php
+|       Security.php
+|       StripeService.php
+|       
++---public
+|   |   .htaccess
+|   |   index.php
+|   |   
+|   +---assets
+|   |   +---css
+|   |   |       admin-extra.css
+|   |   |       admin.css
+|   |   |       auth.css
+|   |   |       main.css
+|   |   |       
+|   |   \---js
+|   |           admin.js
+|   |           main.js
+|   |           
+|   \---uploads
+\---storage
+    \---logs
+            .gitkeep
+            
